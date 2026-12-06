@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 import argparse
-from collections.abc import Iterable, Mapping, MutableMapping
+from collections.abc import Callable, Iterable, Mapping, MutableMapping
 from http import HTTPStatus
-from typing import Any, Callable
+from typing import Any
 
 from flask import Flask, current_app, jsonify, request
 from flask_restful import Api, Resource  # type: ignore[import-untyped]
