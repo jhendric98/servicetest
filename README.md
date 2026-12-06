@@ -1,7 +1,7 @@
 # Chinook Service
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Code style: Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Type Checker: mypy](https://img.shields.io/badge/type%20checker-mypy-blue.svg)](https://mypy-lang.org/)
 [![Code Quality: A+](https://img.shields.io/badge/code%20quality-A%2B-brightgreen.svg)](https://github.com/YOUR_USERNAME/servicetest)
@@ -43,7 +43,7 @@ safe data access patterns, lightweight request validation, and graceful integrat
 
 ### Prerequisites
 
-- Python 3.10 or later (the code relies on modern typing features and SQLAlchemy 2 behaviour).
+- Python 3.11.5 or later (the code relies on modern typing features and SQLAlchemy 2 behaviour).
 - A SQLite copy of the Chinook database (one is shipped as `chinook.db`).
 
 ### Installation
